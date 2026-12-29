@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Premium Dark Navy Background Circular Badge -->
+    <path
+        android:pathData="M60,10 C32.39,10 10,32.39 10,60 C10,87.61 32.39,110 60,110 C87.61,110 110,87.61 110,60 C110,32.39 87.61,10 60,10 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="10"
+                android:endX="110"
+                android:endY="110"
+                android:type="linear">
+                <item android:offset="0" android:color="#1E293B"/> <!-- Deep Slate Navy -->
+                <item android:offset="1" android:color="#0F172A"/> <!-- Deep Slate Background -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer Glow ring -->
+    <path
+        android:pathData="M60,12 C33.5,12 12,33.5 12,60 C12,86.5 33.5,108 60,108 C86.5,108 108,86.5 108,60 C108,33.5 86.5,12 60,12 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#1E3A8A" /> <!-- Dark blue border glow -->
+
+    <!-- Left Alarm Clock Bell -->
+    <path
+        android:pathData="M34,22 C29,22 23,26 21,32 C19,38 21,44 26,47 M21,32 L26,47"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Right Alarm Clock Bell -->
+    <path
+        android:pathData="M86,22 C91,22 97,26 99,32 C101,38 99,44 94,47 M99,32 L94,47"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Clock Top Handle / Loop -->
+    <path
+        android:pathData="M50,18 L70,18"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M55,18 L55,22 M65,18 L65,22"
+        android:strokeWidth="3.5"
+        android:strokeColor="#2563EB" />
+
+    <!-- Left Clock Leg -->
+    <path
+        android:pathData="M24,96 L15,105"
+        android:strokeWidth="6.5"
+        android:strokeColor="#1E293B"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M24,96 L15,105"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round" />
+
+    <!-- Right Clock Leg -->
+    <path
+        android:pathData="M96,96 L105,105"
+        android:strokeWidth="6.5"
+        android:strokeColor="#1E293B"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M96,96 L105,105"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round" />
+
+    <!-- Alarm Clock Core Ring (Vibrant Blue) -->
+    <path
+        android:pathData="M60,26 C41.22,26 26,41.22 26,60 C26,78.78 41.22,94 60,94 C78.78,94 94,78.78 94,60 C94,41.22 78.78,26 60,26 Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#2563EB" />
+
+    <!-- Inner clock dial indicators (4 main hour ticks) -->
+    <path android:pathData="M60,28 L60,33" android:strokeWidth="2.5" android:strokeColor="#3B82F6" android:strokeLineCap="round" />
+    <path android:pathData="M60,92 L60,87" android:strokeWidth="2.5" android:strokeColor="#3B82F6" android:strokeLineCap="round" />
+    <path android:pathData="M28,60 L33,60" android:strokeWidth="2.5" android:strokeColor="#3B82F6" android:strokeLineCap="round" />
+    <path android:pathData="M92,60 L87,60" android:strokeWidth="2.5" android:strokeColor="#3B82F6" android:strokeLineCap="round" />
+
+    <!-- Glowing Electric Yellow Lightning Bolt in the Center -->
+    <!-- Shadow/Glow layer of the lightning bolt -->
+    <path
+        android:pathData="M60,36 L43,62 L56,62 L52,84 L77,52 L62,52 Z"
+        android:fillColor="#FEF08A" /> <!-- Soft yellow fill glow -->
+
+    <!-- Core yellow lighting bolt -->
+    <!-- We shift it slightly to fit perfectly with stroke -->
+    <path
+        android:pathData="M60,36 L44,62 M44,62 L57,62 M57,62 L53,84 M53,84 L76,52 M76,52 L63,52 M63,52 L60,36"
+        android:strokeWidth="1.5"
+        android:strokeColor="#F59E0B" /> <!-- Strong amber outer stroke -->
+    <path
+        android:pathData="M59.5,37.5 L45,61 L57,61 L53,82.5 L74.5,53 L62,53 Z"
+        android:fillColor="#FBBF24" /> <!-- Golden/Amber gradient-like fill -->
+
+</vector>

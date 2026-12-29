@@ -1,0 +1,6 @@
+{
+  "name": "NoLazy Alarm",
+  "description": "Smart wake-up alarm with cognitive challenges to prevent oversleeping. Built by SamGeniX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
